@@ -1,44 +1,49 @@
-! This RecNet replacement is made on Node.js, make sure to download it, i recommend using Node.js v22.12.0 !
+! This RecNet replacement is made using Node.js. Make sure to download it. I recommend using Node.js v22.12.0 !
 
-[Preparing](#Preparing-and-installing)
-
-[Configuring](#Configuring)
-
+[Preparing](#preparing-and-installing)
+[Configuring](#configuring)
 
 # Preparing and installing
 
 ## Auto install
 
-i made a batch file called "FirstRun" run it to automatically install libs and run server
+I made a batch file called `FirstRun`. Run it to automatically install all required libraries and start the server.
 
 ## Manual install
 
-Open terminal and run "npm install" this will install all needed libraries
-Next after you installed all modules run "node index" or "node index.js"
-If you got an error and script is not running try running command "npm install chalk@^4.1.2"
-And then run script again
+Open your terminal and run `npm install` — this will install all required libraries.
+After installation is complete, run `node index` or `node index.js`.
+
+If you get an error and the script does not run, try running this command:
+
+`npm install chalk@^4.1.2`
+
+Then run the script again.
 
 # Configuring
+
 ## Changing names
-Rename config.template.json to config.json and open it
 
-rename LunarRecNew in "name" to your Revival project name
+Rename `config.template.json` to `config.json` and open it.
 
-change description to your description
+Change `LunarRecNew` in `"name"` to your Revival project name.
 
-change owner to your nickname
+Change `"description"` to your own description.
 
-change website if you have one
+Change `"owner"` to your nickname.
 
-## Configuring server
-"logConnections": this will log any connections to the server into terminal(use this if you don't know when your rr patch works or not)
+Change `"website"` if you have one.
 
-"targetVersion": if null server will automatically change mode(it does nothing because disabling JWT tokens doesn't work properly
+## Server configuration
 
-"customPosters": if false everything will show up as it should but if you will enable it some images will change to images from cdn/posters
+`logConnections`: logs all incoming connections to the terminal (use this if you want to check when your Rec Room patch works or not).
 
-"allow2016AndEarly2017": this currently not implemented completly
+`targetVersion`: if set to `null`, the server will automatically select a mode (currently does nothing because disabling JWT tokens does not work properly).
 
-"clearImageCacheOnLaunch": in LunarRec it was set to true as default but i think you don't need it, this will delete every image that users shared in recroom to your recnet server
+`customPosters`: if `false` everything displays normally. When enabled, some images will be replaced with images from `cdn/posters`.
 
-"token_signature": change this to just random letters, if anyone will get your token signature they could login to any account
+`allow2016AndEarly2017`: currently not fully implemented.
+
+`clearImageCacheOnLaunch`: in LunarRec this was `true` by default, but you likely do not need this enabled. This will delete every image shared by users to your RecNet server on launch.
+
+`token_signature`: change this to random letters. If someone gets your token signature, they will be able to log into any account.
