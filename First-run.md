@@ -1,4 +1,4 @@
-! This RecNet replacer is made on Node.js, make sure to download it, i recommend using Node.js v22.12.0 !
+! This RecNet replacement is made on Node.js, make sure to download it, i recommend using Node.js v22.12.0 !
 
 [Preparing](#Preparing-and-installing)
 
